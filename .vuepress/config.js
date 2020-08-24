@@ -40,9 +40,13 @@ module.exports = {
             "link": "/docs/front-end/"
           },
           {
+            "text": "TypeScript",
+            "link": "/docs/typescript/"
+          },
+          {
             "text": "后端",
             "link": "/docs/back-end/"
-          }
+          },
         ]
       },
       {
@@ -73,6 +77,14 @@ module.exports = {
         "python",
         "django",
         "flask"
+      ],
+      "/docs/typescript/": [
+        "",
+        "1_static_object_type",
+        "2_type_note",
+        "3_func_type",
+        "4_array_type",
+        "5_interface",
       ],
     },
     "type": "blog",

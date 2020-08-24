@@ -11,6 +11,7 @@ git push -f https://gitee.com/pantong/pantong.git master
 
 # 进入生成的文件夹,将打包后的文件推送的pages分支
 cd public
+git init
 git add .
 git commit -m 'pages update'
 git push -f https://gitee.com/pantong/pantong.git master:pages
