@@ -16,4 +16,4 @@ git add .
 git commit -m 'pages update'
 git push -f https://gitee.com/pantong/pantong.git master:pages
 
-cd –
+cd -
