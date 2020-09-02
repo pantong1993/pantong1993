@@ -40,9 +40,13 @@ module.exports = {
             "link": "/docs/front-end/"
           },
           {
-            "text": "后端",
-            "link": "/docs/back-end/"
+            "text": "Python",
+            "link": "/docs/Python/"
           },
+          {
+            "text": "Golang",
+            "link": "/docs/Golang/"
+          }
         ]
       },
       {
@@ -70,12 +74,15 @@ module.exports = {
         "TypeScript",
         "Electron"
       ],
-      "/docs/back-end/": [
+      "/docs/Python/": [
         "",
         "python",
         "django",
         "flask"
       ],
+      "/docs/Golang/": [
+        "",
+      ]
     },
     "type": "blog",
     "blogConfig": {
