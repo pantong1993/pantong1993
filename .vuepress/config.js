@@ -82,6 +82,10 @@ module.exports = {
       ],
       "/docs/Golang/": [
         "",
+        "入门",
+        "基础",
+        "进阶",
+        "高阶"
       ]
     },
     "type": "blog",

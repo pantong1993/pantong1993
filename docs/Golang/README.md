@@ -1,5 +1,5 @@
 ---
-title: Golang
+title: Golang学习要点
 date: 2020-08-05
 ---
 
