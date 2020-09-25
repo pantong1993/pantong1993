@@ -46,8 +46,17 @@ module.exports = {
           {
             "text": "Golang",
             "link": "/docs/Golang/"
+          },
+          {
+            "text": "区块链",
+            "link": "/docs/Blockchain/"
           }
         ]
+      },
+      {
+        "text": "关于",
+        "link": "/about/",
+        "icon": "reco-account"
       },
       {
         "text": "外链",
@@ -86,6 +95,11 @@ module.exports = {
         "基础",
         "进阶",
         "高阶"
+      ],
+      "/docs/Blockchain/": [
+        "",
+        "BTC",
+        "ETH"
       ]
     },
     "type": "blog",
