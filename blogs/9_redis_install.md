@@ -5,7 +5,7 @@ tags:
  - redis
  - linux
 categories: 
- - 日常工作
+ - 运维
 ---
 
 ## 1.下载解压安装

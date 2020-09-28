@@ -1,11 +1,11 @@
 ---
-title: mongodb
+title: mongodb安装
 date: 2020-09-04
 tags:
  - mongodb
  - linux
 categories: 
- - 日常工作
+ - 运维
 ---
 
 ## 1.下载解压

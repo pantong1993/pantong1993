@@ -5,7 +5,7 @@ tags:
  - python
  - sqlalchemy
 categories: 
- - 日常工作
+ - 后端
 ---
 
 ## 1.创建连接
@@ -20,23 +20,21 @@ from dbs import models
 from conf.settings import Setting as s
 
 
-def get_session():
-    engine = create_engine(
-        f"mysql+mysqldb://{s.MYSQL_USER}:{s.MYSQL_PASSWORD}@{s.MYSQL_HOST}:{s.MYSQL_PORT}/{s.MYSQL_DB}?charset=utf8",
-        max_overflow=0,  # 超过连接池大小外最多创建的连接
-        pool_size=10,  # 连接池大小
-        pool_timeout=30,  # 池中没有线程最多等待的时间，否则报错
-        pool_recycle=-1  # 多久之后对线程池中的线程进行一次连接的回收（重置）
-    )
-    DBSession = sessionmaker(bind=engine)
-    Session = DBSession()
-    return Session
+engine = create_engine(
+    f"mysql+mysqldb://{s.MYSQL_USER}:{s.MYSQL_PASSWORD}@{s.MYSQL_HOST}:{s.MYSQL_PORT}/{s.MYSQL_DB}?charset=utf8",
+    max_overflow=0,  # 超过连接池大小外最多创建的连接
+    pool_size=10,  # 连接池大小
+    pool_timeout=30,  # 池中没有线程最多等待的时间，否则报错
+    pool_recycle=-1  # 多久之后对线程池中的线程进行一次连接的回收（重置）
+)
+DBSession = sessionmaker(bind=engine)
+Session = DBSession()
 
 
 @contextmanager
 def db_scope():
     """Provide a transactional scope around a series of operations."""
-    db = get_session()
+    db = Session()
     try:
         yield db
         db.commit()
@@ -469,6 +467,26 @@ conn.close()
 
 - 方式一使用的是 session连接;
 - 方式二使用的是引擎创建连接;
+
+## 6.pandas sql
+
+- sqlalchemy对象转pandas DateFrame对象
+
+```python
+import pandas as pd
+from sqlalchemy.orm.query import Query
+
+with db_scope() as db_:
+    # 注意这里不能使用 all(), first()等
+    objs_: Query = db_.query(models.AccountSendOrderInfo.create_time, models.AccountSendOrderInfo.account_id)
+    objs_ = db_.query().with_entities(models.AccountSendOrderInfo.create_time,models.AccountSendOrderInfo.account_id)
+	
+    # 表示sql语句
+    print(objs_.statement)
+    # db_.bind表示数据库链接
+    df = pd.read_sql_query(objs_.statement, db_.bind)     
+    print(df)
+```
 
 
 

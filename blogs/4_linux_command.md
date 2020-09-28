@@ -4,8 +4,7 @@ date: 2020-08-17
 tags:
  - linux
 categories:
- - 日常工作
-
+ - 运维
 ---
 
 ## 1.文件相关

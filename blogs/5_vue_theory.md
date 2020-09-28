@@ -4,10 +4,8 @@ date: 2020-08-18
 tags:
  - vue
 categories: 
- - 日常工作
+ - 前端
 ---
-
-
 
 ## 1.mvvm
 

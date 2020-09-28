@@ -1,10 +1,10 @@
 ---
-title: mysql知识相关
+title: mysql安装
 date: 2020-08-17
 tags:
  - mysql
 categories: 
- - 日常工作
+ - 运维
 ---
 
 ## 1.安装

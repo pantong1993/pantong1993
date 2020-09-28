@@ -5,7 +5,7 @@ tags:
  - python
  - linux
 categories: 
- - 日常工作
+ - 运维
 ---
 
 ## 1.升级环境

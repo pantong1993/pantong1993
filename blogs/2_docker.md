@@ -1,10 +1,10 @@
 ---
-title: docker相关
+title: docker相关知识
 date: 2020-08-17
 tags:
  - docker
 categories: 
- - 日常工作
+ - 运维
 ---
 
 ## 1.安装docker

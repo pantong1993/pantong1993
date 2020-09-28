@@ -4,7 +4,7 @@ date: 2020-08-17
 tags:
  - vue
 categories:
- - 日常工作
+ - 运维
 ---
 
 ## 1.vue配置

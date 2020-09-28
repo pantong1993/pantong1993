@@ -4,7 +4,7 @@ date: 2020-08-19
 tags:
  - python
 categories: 
- - 日常工作
+ - 运维
 ---
 
 ## 1.pipreqs

@@ -5,7 +5,7 @@ tags:
  - nginx
  - linux
 categories: 
- - 日常工作
+ - 运维
 ---
 
 ## 1.`yum`安装
