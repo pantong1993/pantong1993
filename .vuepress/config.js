@@ -40,6 +40,10 @@ module.exports = {
             "link": "/docs/front-end/"
           },
           {
+            "text": "React",
+            "link": "/docs/react/"
+          },
+          {
             "text": "Python",
             "link": "/docs/Python/"
           },
@@ -82,6 +86,13 @@ module.exports = {
         "vue",
         "TypeScript",
         "Electron"
+      ],
+      "/docs/react/": [
+        "",
+        "react",
+        "react-router",
+        "redux",
+        "demo"
       ],
       "/docs/Python/": [
         "",
