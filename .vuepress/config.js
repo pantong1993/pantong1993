@@ -92,7 +92,8 @@ module.exports = {
         "react",
         "react-router",
         "redux",
-        "demo"
+        "demo",
+        "react_hook"
       ],
       "/docs/Python/": [
         "",
