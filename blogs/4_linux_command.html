@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Linux常用命令 | 个人博客</title>
+    <meta name="generator" content="VuePress 1.5.0">
+    <link rel="icon" href="/pantong1993/favicon.ico">
+    <meta name="description" content="个人博客">
+    <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+    <link rel="preload" href="/pantong1993/assets/css/0.styles.4679955b.css" as="style"><link rel="preload" href="/pantong1993/assets/js/app.fd70b332.js" as="script"><link rel="preload" href="/pantong1993/assets/js/3.852716d1.js" as="script"><link rel="preload" href="/pantong1993/assets/js/1.922d510a.js" as="script"><link rel="preload" href="/pantong1993/assets/js/8.8b60ab3f.js" as="script"><link rel="prefetch" href="/pantong1993/assets/js/10.439b13f1.js"><link rel="prefetch" href="/pantong1993/assets/js/11.07b7cde2.js"><link rel="prefetch" href="/pantong1993/assets/js/12.08dd6420.js"><link rel="prefetch" href="/pantong1993/assets/js/13.23d41063.js"><link rel="prefetch" href="/pantong1993/assets/js/14.bc366eb9.js"><link rel="prefetch" href="/pantong1993/assets/js/15.a639324f.js"><link rel="prefetch" href="/pantong1993/assets/js/16.a72b2519.js"><link rel="prefetch" href="/pantong1993/assets/js/17.898d1185.js"><link rel="prefetch" href="/pantong1993/assets/js/18.d14900b2.js"><link rel="prefetch" href="/pantong1993/assets/js/19.3915a0de.js"><link rel="prefetch" href="/pantong1993/assets/js/20.a8b3b2a7.js"><link rel="prefetch" href="/pantong1993/assets/js/21.760a3b91.js"><link rel="prefetch" href="/pantong1993/assets/js/22.db166be4.js"><link rel="prefetch" href="/pantong1993/assets/js/23.9dcdeba9.js"><link rel="prefetch" href="/pantong1993/assets/js/24.d96cb815.js"><link rel="prefetch" href="/pantong1993/assets/js/25.4440de00.js"><link rel="prefetch" href="/pantong1993/assets/js/26.05f4cc05.js"><link rel="prefetch" href="/pantong1993/assets/js/27.a4edb60a.js"><link rel="prefetch" href="/pantong1993/assets/js/28.7a164d84.js"><link rel="prefetch" href="/pantong1993/assets/js/29.64432ed1.js"><link rel="prefetch" href="/pantong1993/assets/js/30.d24b5435.js"><link rel="prefetch" href="/pantong1993/assets/js/31.48f357f4.js"><link rel="prefetch" href="/pantong1993/assets/js/32.7dd208f0.js"><link rel="prefetch" href="/pantong1993/assets/js/33.ade24e94.js"><link rel="prefetch" href="/pantong1993/assets/js/34.ac5aa410.js"><link rel="prefetch" href="/pantong1993/assets/js/35.526625ee.js"><link rel="prefetch" href="/pantong1993/assets/js/36.8c684869.js"><link rel="prefetch" href="/pantong1993/assets/js/37.0ab7eaa5.js"><link rel="prefetch" href="/pantong1993/assets/js/38.6e39ead9.js"><link rel="prefetch" href="/pantong1993/assets/js/39.b1fbd9d9.js"><link rel="prefetch" href="/pantong1993/assets/js/4.2902f5f9.js"><link rel="prefetch" href="/pantong1993/assets/js/40.45d1a75b.js"><link rel="prefetch" href="/pantong1993/assets/js/41.42a647bd.js"><link rel="prefetch" href="/pantong1993/assets/js/42.5374efd8.js"><link rel="prefetch" href="/pantong1993/assets/js/43.65425b28.js"><link rel="prefetch" href="/pantong1993/assets/js/44.02fdf8eb.js"><link rel="prefetch" href="/pantong1993/assets/js/45.382c38c4.js"><link rel="prefetch" href="/pantong1993/assets/js/46.52017d2d.js"><link rel="prefetch" href="/pantong1993/assets/js/47.c4e6df8e.js"><link rel="prefetch" href="/pantong1993/assets/js/48.5501b8f5.js"><link rel="prefetch" href="/pantong1993/assets/js/49.7c7217d4.js"><link rel="prefetch" href="/pantong1993/assets/js/5.8745d8f0.js"><link rel="prefetch" href="/pantong1993/assets/js/50.d91253d6.js"><link rel="prefetch" href="/pantong1993/assets/js/51.70859519.js"><link rel="prefetch" href="/pantong1993/assets/js/6.3d2119ee.js"><link rel="prefetch" href="/pantong1993/assets/js/7.08d80b89.js"><link rel="prefetch" href="/pantong1993/assets/js/9.26f0ddad.js">
+    <link rel="stylesheet" href="/pantong1993/assets/css/0.styles.4679955b.css">
+  </head>
+  <body>
+    <div id="app" data-server-rendered="true"><div class="theme-container no-sidebar" data-v-dad8a512><div data-v-dad8a512><div id="loader-wrapper" class="loading-wrapper" data-v-d48f4d20 data-v-dad8a512 data-v-dad8a512><div class="loader-main" data-v-d48f4d20><div data-v-d48f4d20></div><div data-v-d48f4d20></div><div data-v-d48f4d20></div><div data-v-d48f4d20></div></div> <!----> <!----></div> <div class="password-shadow password-wrapper-out" style="display:none;" data-v-64685f0e data-v-dad8a512 data-v-dad8a512><h3 class="title" style="display:none;" data-v-64685f0e data-v-64685f0e>个人博客</h3> <!----> <label id="box" class="inputBox" style="display:none;" data-v-64685f0e data-v-64685f0e><input type="password" value="" data-v-64685f0e> <span data-v-64685f0e>Konck! Knock!</span> <button data-v-64685f0e>OK</button></label> <div class="footer" style="display:none;" data-v-64685f0e data-v-64685f0e><span data-v-64685f0e><i class="iconfont reco-theme" data-v-64685f0e></i> <a target="blank" href="https://vuepress-theme-reco.recoluan.com" data-v-64685f0e>vuePress-theme-reco</a></span> <span data-v-64685f0e><i class="iconfont reco-copyright" data-v-64685f0e></i> <a data-v-64685f0e><span data-v-64685f0e>pantong</span>
+            
+          <span data-v-64685f0e>2018 - </span>
+          2026
+        </a></span></div></div> <div class="hide" data-v-dad8a512><header class="navbar" data-v-dad8a512><div class="sidebar-button"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" viewBox="0 0 448 512" class="icon"><path fill="currentColor" d="M436 124H12c-6.627 0-12-5.373-12-12V80c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12z"></path></svg></div> <a href="/pantong1993/" class="home-link router-link-active"><img src="/pantong1993/logo.png" alt="个人博客" class="logo"> <span class="site-name">个人博客</span></a> <div class="links"><div class="color-picker"><a class="color-button"><i class="iconfont reco-color"></i></a> <div class="color-picker-menu" style="display:none;"><div class="mode-options"><h4 class="title">Choose mode</h4> <ul class="color-mode-options"><li class="dark">dark</li><li class="auto active">auto</li><li class="light">light</li></ul></div></div></div> <div class="search-box"><i class="iconfont reco-search"></i> <input aria-label="Search" autocomplete="off" spellcheck="false" value=""> <!----></div> <nav class="nav-links can-hide"><div class="nav-item"><a href="/pantong1993/" class="nav-link"><i class="iconfont reco-home"></i>
+  首页
+</a></div><div class="nav-item"><div class="dropdown-wrapper"><a class="dropdown-title"><span class="title"><i class="iconfont reco-category"></i>
+      分类
+    </span> <span class="arrow right"></span></a> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/pantong1993/categories/运维/" class="nav-link"><i class="iconfont undefined"></i>
+  运维
+</a></li><li class="dropdown-item"><!----> <a href="/pantong1993/categories/前端/" class="nav-link"><i class="iconfont undefined"></i>
+  前端
+</a></li><li class="dropdown-item"><!----> <a href="/pantong1993/categories/后端/" class="nav-link"><i class="iconfont undefined"></i>
+  后端
+</a></li></ul></div></div><div class="nav-item"><a href="/pantong1993/tag/" class="nav-link"><i class="iconfont reco-tag"></i>
+  标签
+</a></div><div class="nav-item"><a href="/pantong1993/timeline/" class="nav-link"><i class="iconfont reco-date"></i>
+  时间线
+</a></div><div class="nav-item"><div class="dropdown-wrapper"><a class="dropdown-title"><span class="title"><i class="iconfont reco-message"></i>
+      文档
+    </span> <span class="arrow right"></span></a> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/pantong1993/docs/front-end/" class="nav-link"><i class="iconfont undefined"></i>
+  前端
+</a></li><li class="dropdown-item"><!----> <a href="/pantong1993/docs/react/" class="nav-link"><i class="iconfont undefined"></i>
+  React
+</a></li><li class="dropdown-item"><!----> <a href="/pantong1993/docs/Python/" class="nav-link"><i class="iconfont undefined"></i>
+  Python
+</a></li><li class="dropdown-item"><!----> <a href="/pantong1993/docs/Golang/" class="nav-link"><i class="iconfont undefined"></i>
+  Golang
+</a></li><li class="dropdown-item"><!----> <a href="/pantong1993/docs/Blockchain/" class="nav-link"><i class="iconfont undefined"></i>
+  区块链
+</a></li></ul></div></div><div class="nav-item"><a href="/pantong1993/about/" class="nav-link"><i class="iconfont reco-account"></i>
+  关于
+</a></div><div class="nav-item"><div class="dropdown-wrapper"><a class="dropdown-title"><span class="title"><i class="iconfont reco-message"></i>
+      外链
+    </span> <span class="arrow right"></span></a> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="https://github.com/pantong1993" target="_blank" rel="noopener noreferrer" class="nav-link external"><i class="iconfont reco-github"></i>
+  GitHub
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" x="0px" y="0px" viewBox="0 0 100 100" width="15" height="15" class="icon outbound"><path fill="currentColor" d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"></path> <polygon fill="currentColor" points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"></polygon></svg></a></li></ul></div></div> <!----></nav></div></header> <div class="sidebar-mask" data-v-dad8a512></div> <aside class="sidebar" data-v-dad8a512><div class="personal-info-wrapper" data-v-ca798c94 data-v-dad8a512><img src="/pantong1993/avatar.png" alt="author-avatar" class="personal-img" data-v-ca798c94> <h3 class="name" data-v-ca798c94>
+    pantong
+  </h3> <div class="num" data-v-ca798c94><div data-v-ca798c94><h3 data-v-ca798c94>11</h3> <h6 data-v-ca798c94>Article</h6></div> <div data-v-ca798c94><h3 data-v-ca798c94>9</h3> <h6 data-v-ca798c94>Tag</h6></div></div> <hr data-v-ca798c94></div> <nav class="nav-links"><div class="nav-item"><a href="/pantong1993/" class="nav-link"><i class="iconfont reco-home"></i>
+  首页
+</a></div><div class="nav-item"><div class="dropdown-wrapper"><a class="dropdown-title"><span class="title"><i class="iconfont reco-category"></i>
+      分类
+    </span> <span class="arrow right"></span></a> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/pantong1993/categories/运维/" class="nav-link"><i class="iconfont undefined"></i>
+  运维
+</a></li><li class="dropdown-item"><!----> <a href="/pantong1993/categories/前端/" class="nav-link"><i class="iconfont undefined"></i>
+  前端
+</a></li><li class="dropdown-item"><!----> <a href="/pantong1993/categories/后端/" class="nav-link"><i class="iconfont undefined"></i>
+  后端
+</a></li></ul></div></div><div class="nav-item"><a href="/pantong1993/tag/" class="nav-link"><i class="iconfont reco-tag"></i>
+  标签
+</a></div><div class="nav-item"><a href="/pantong1993/timeline/" class="nav-link"><i class="iconfont reco-date"></i>
+  时间线
+</a></div><div class="nav-item"><div class="dropdown-wrapper"><a class="dropdown-title"><span class="title"><i class="iconfont reco-message"></i>
+      文档
+    </span> <span class="arrow right"></span></a> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/pantong1993/docs/front-end/" class="nav-link"><i class="iconfont undefined"></i>
+  前端
+</a></li><li class="dropdown-item"><!----> <a href="/pantong1993/docs/react/" class="nav-link"><i class="iconfont undefined"></i>
+  React
+</a></li><li class="dropdown-item"><!----> <a href="/pantong1993/docs/Python/" class="nav-link"><i class="iconfont undefined"></i>
+  Python
+</a></li><li class="dropdown-item"><!----> <a href="/pantong1993/docs/Golang/" class="nav-link"><i class="iconfont undefined"></i>
+  Golang
+</a></li><li class="dropdown-item"><!----> <a href="/pantong1993/docs/Blockchain/" class="nav-link"><i class="iconfont undefined"></i>
+  区块链
+</a></li></ul></div></div><div class="nav-item"><a href="/pantong1993/about/" class="nav-link"><i class="iconfont reco-account"></i>
+  关于
+</a></div><div class="nav-item"><div class="dropdown-wrapper"><a class="dropdown-title"><span class="title"><i class="iconfont reco-message"></i>
+      外链
+    </span> <span class="arrow right"></span></a> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="https://github.com/pantong1993" target="_blank" rel="noopener noreferrer" class="nav-link external"><i class="iconfont reco-github"></i>
+  GitHub
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" x="0px" y="0px" viewBox="0 0 100 100" width="15" height="15" class="icon outbound"><path fill="currentColor" d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"></path> <polygon fill="currentColor" points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"></polygon></svg></a></li></ul></div></div> <!----></nav> <!----> </aside> <div class="password-shadow password-wrapper-in" style="display:none;" data-v-64685f0e data-v-dad8a512><h3 class="title" style="display:none;" data-v-64685f0e data-v-64685f0e>Linux常用命令</h3> <!----> <label id="box" class="inputBox" style="display:none;" data-v-64685f0e data-v-64685f0e><input type="password" value="" data-v-64685f0e> <span data-v-64685f0e>Konck! Knock!</span> <button data-v-64685f0e>OK</button></label> <div class="footer" style="display:none;" data-v-64685f0e data-v-64685f0e><span data-v-64685f0e><i class="iconfont reco-theme" data-v-64685f0e></i> <a target="blank" href="https://vuepress-theme-reco.recoluan.com" data-v-64685f0e>vuePress-theme-reco</a></span> <span data-v-64685f0e><i class="iconfont reco-copyright" data-v-64685f0e></i> <a data-v-64685f0e><span data-v-64685f0e>pantong</span>
+            
+          <span data-v-64685f0e>2018 - </span>
+          2026
+        </a></span></div></div> <div data-v-dad8a512><main class="page"><div class="page-title" style="display:none;"><h1>Linux常用命令</h1> <div data-v-3b7f5bdf><i class="iconfont reco-account" data-v-3b7f5bdf><span data-v-3b7f5bdf>pantong</span></i> <i class="iconfont reco-date" data-v-3b7f5bdf><span data-v-3b7f5bdf>2020-08-17</span></i> <!----> <i class="iconfont reco-tag tags" data-v-3b7f5bdf><span class="tag-item" data-v-3b7f5bdf>linux</span></i></div></div> <div class="theme-reco-content content__default" style="display:none;"><h2 id="_1-文件相关"><a href="#_1-文件相关" class="header-anchor">#</a> 1.文件相关</h2> <h3 id="_1-1mkdir创建目录"><a href="#_1-1mkdir创建目录" class="header-anchor">#</a> 1.1mkdir创建目录</h3> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token function">make</span> directory <span class="token operator">&gt;</span> mk <span class="token function">dir</span> <span class="token operator">&gt;</span> <span class="token function">mkdir</span>
+
+<span class="token comment"># 递归创建a/b c/d</span>
+<span class="token function">mkdir</span> -p a/b c/d
+
+<span class="token comment"># 递归创建test/a,b,c,d四个目录</span>
+<span class="token function">mkdir</span> -p test/<span class="token punctuation">{</span>a,b,c,d<span class="token punctuation">}</span>
+
+<span class="token comment"># 递归创建文件夹a/b/c/d/e</span>
+<span class="token function">mkdir</span> -p a/b/c/d/e
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br></div></div><h3 id="_1-2ls查看目录内容"><a href="#_1-2ls查看目录内容" class="header-anchor">#</a> 1.2ls查看目录内容</h3> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code> <span class="token function">ls</span> -- list directory contents 
+ <span class="token function">ls</span> /oldboy
+ <span class="token comment"># 查看详情</span>
+ ll
+   -a  <span class="token comment"># 查看隐藏文件</span>
+   -h  <span class="token comment"># 查看文件大小</span>
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br></div></div><h3 id="_1-3cd改变目录位置"><a href="#_1-3cd改变目录位置" class="header-anchor">#</a> 1.3cd改变目录位置</h3> <div class="language- line-numbers-mode"><pre class="language-text"><code>cd /home
+cd ~  # 切换到当前用户目录
+cd -  # 切换上一次目录
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br></div></div><h3 id="_1-4-pwd打印工作目录位置"><a href="#_1-4-pwd打印工作目录位置" class="header-anchor">#</a> 1.4.pwd打印工作目录位置</h3> <div class="language- line-numbers-mode"><pre class="language-text"><code>pwd -- return working directory namepwd
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br></div></div><h3 id="_1-5touch创建文件"><a href="#_1-5touch创建文件" class="header-anchor">#</a> 1.5touch创建文件</h3> <p>创建文本</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>touch  happy.txt
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br></div></div><h3 id="_1-6cat文件内容"><a href="#_1-6cat文件内容" class="header-anchor">#</a> 1.6cat文件内容</h3> <p>cat命令用于查看纯文本文件（常用于内容较少的）</p> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token comment">#查看文件，显示行号</span>
+<span class="token function">cat</span> -n xxx.py
+<span class="token comment">#查看文件</span>
+<span class="token function">cat</span> xxx.py
+
+<span class="token comment">#在每一行的结尾加上$符</span>
+<span class="token punctuation">[</span>root@master tmp<span class="token punctuation">]</span><span class="token comment"># cat -E 1.txt</span>
+
+<span class="token comment">#追加文字到文件cat &gt;&gt;/tmp/oldboy.txt &lt;&lt; EOF</span>
+唧唧复唧唧
+木兰开飞机
+开的什么机
+波音747
+EOF
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br><span class="line-number">14</span><br></div></div><h3 id="_1-7more查看文件"><a href="#_1-7more查看文件" class="header-anchor">#</a> 1.7more查看文件</h3> <p>1.more命令用于查看内容较多的文本，例如要看一个很长的配置文件，cat查看内容屏幕会快速翻滚到结尾。</p> <p>2.more命令查看文本会以百分比形式告知已经看到了多少，使用回车键向下读取内容</p> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token function">more</span> /etc/passwd
+<span class="token comment"># 按下空格space是翻页</span>
+<span class="token comment"># 按下b键是上一页</span>
+<span class="token comment"># 回车键向下读取内容</span>
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br></div></div><h3 id="_1-8echo打印"><a href="#_1-8echo打印" class="header-anchor">#</a> 1.8echo打印</h3> <p>echo命令用于在终端输出字符串或变量提取后的值，格式是“echo 【字符串|$变量】”</p> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token comment">#默认吧内容显示到终端上 </span>
+<span class="token builtin class-name">echo</span> <span class="token string">&quot;123&quot;</span> <span class="token operator">&gt;</span> /tmp/test.txt
+<span class="token builtin class-name">echo</span> <span class="token environment constant">$PATH</span> <span class="token comment">#取出打印PATH的值</span>
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br></div></div><h3 id="_1-9linux特殊符号"><a href="#_1-9linux特殊符号" class="header-anchor">#</a> 1.9Linux特殊符号</h3> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token comment"># 输入/输出 重定向符号</span>
+<span class="token number">1</span>.<span class="token operator">&gt;&gt;</span>    追加重定向，把文字追加到文件的结尾
+<span class="token number">2</span>.<span class="token operator">&gt;</span>     重定向符号，清空原文件所有内容，然后把文字覆盖到文件末尾
+<span class="token number">3</span>.<span class="token operator">&lt;</span>     输入重定向
+<span class="token number">4</span>.<span class="token operator">&lt;&lt;</span>    将输入结果输入重定向
+<span class="token number">5</span>.通配符  <span class="token function">ls</span> -l /etc/us*
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br></div></div><h3 id="_1-10cp复制命令"><a href="#_1-10cp复制命令" class="header-anchor">#</a> 1.10cp复制命令</h3> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>复制 <span class="token operator">&gt;</span> copy <span class="token operator">&gt;</span> <span class="token function">cp</span>
+
+<span class="token function">cp</span> -r <span class="token comment"># 递归,复制目录以及目录的子孙后代</span>
+<span class="token function">cp</span> -p <span class="token comment"># 复制文件，同时保持文件属性不变，可以用stat</span>
+<span class="token function">cp</span> -a <span class="token comment"># 相当于-pdr</span>
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br></div></div><h3 id="_1-11mv移动命令"><a href="#_1-11mv移动命令" class="header-anchor">#</a> 1.11mv移动命令</h3> <p>mv命令可以移动文件，文件夹</p> <p>mv命令可以重命名</p> <h3 id="_1-12rm删除命令"><a href="#_1-12rm删除命令" class="header-anchor">#</a> 1.12rm删除命令</h3> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>删除  <span class="token operator">&gt;</span> remove <span class="token operator">&gt;</span> <span class="token function">rm</span>
+参数  -i  需要删除确认　　　
+	 -f  强制删除     
+	 -r  递归删除目录和内容
+
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br></div></div><h2 id="_2-日常命令"><a href="#_2-日常命令" class="header-anchor">#</a> 2.日常命令</h2> <h3 id="_2-1find查找命令"><a href="#_2-1find查找命令" class="header-anchor">#</a> 2.1find查找命令</h3> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token comment"># Linux里如何找到需要的文件 例如 oldboy.py</span>
+<span class="token function">find</span> 在哪里<span class="token punctuation">(</span>目录<span class="token punctuation">)</span> 什么类型（文件类型） 叫什么名字（文件名）
+参数
+-name 按照文件名查找文件
+-type 查找某一类型的文件，诸如：
+    b - 块设备文件。
+    d - 目录。
+    c - 字符设备文件。
+    p - 管道文件。
+    l - 符号链接文件。
+    f - 普通文件。
+    s - socket文件
+    
+<span class="token function">find</span> /tmp/ -type f  -name <span class="token string">&quot;redis.conf&quot;</span>
+
+<span class="token comment">#找出/tmp所有以 .txt 结尾的文件</span>
+<span class="token function">find</span> /tmp/ -type f -name <span class="token string">&quot;*.txt&quot;</span>
+
+<span class="token comment">#找到/etc下所有名字以host开头的文件</span>
+<span class="token function">find</span> /etc -name <span class="token string">'host*'</span>
+
+<span class="token comment">#找到/opt上一个名为settings.py</span>
+<span class="token function">find</span> /opt -name <span class="token string">'settings.py'</span>
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br><span class="line-number">14</span><br><span class="line-number">15</span><br><span class="line-number">16</span><br><span class="line-number">17</span><br><span class="line-number">18</span><br><span class="line-number">19</span><br><span class="line-number">20</span><br><span class="line-number">21</span><br><span class="line-number">22</span><br><span class="line-number">23</span><br></div></div><h3 id="_2-2管道符"><a href="#_2-2管道符" class="header-anchor">#</a> 2.2管道符”|”</h3> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>Linux提供的管道符“<span class="token operator">|</span>”讲两条命令隔开，管道符左边命令的输出会作为管道符右边命令的输入。
+常见用法：
+<span class="token comment">#检查python程序是否启动</span>
+<span class="token function">ps</span> -ef<span class="token operator">|</span><span class="token function">grep</span> <span class="token string">&quot;python&quot;</span>
+<span class="token comment">#找到/tmp目录下所有txt文件</span>
+<span class="token function">ls</span> /tmp<span class="token operator">|</span><span class="token function">grep</span> <span class="token string">'.txt'</span>
+<span class="token comment">#检查nginx的端口是否存活</span>
+<span class="token function">netstat</span> -tunlp <span class="token operator">|</span><span class="token function">grep</span> nginx
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br></div></div><p>命令格式： 命令A | 命令B</p> <h3 id="_2-3grep搜索命令"><a href="#_2-3grep搜索命令" class="header-anchor">#</a> 2.3grep搜索命令</h3> <p>(global search regular expression(RE) and print out the line,全面搜索正则表达式并把行打印出来)是一种强大的文本搜索工具，它能使用正则表达式搜索文本，并把匹配的行打印出来。</p> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>语法：
+<span class="token function">grep</span> <span class="token punctuation">[</span>参数<span class="token punctuation">]</span> <span class="token punctuation">[</span>--color<span class="token operator">=</span>auto<span class="token punctuation">]</span> <span class="token punctuation">[</span>字符串<span class="token punctuation">]</span> filename
+参数详解:
+    -i <span class="token builtin class-name">:</span> 忽略大小写
+    -n <span class="token builtin class-name">:</span> 输出行号
+    -v <span class="token builtin class-name">:</span> 反向选择
+	--color <span class="token operator">=</span> auto <span class="token builtin class-name">:</span> 给关键词部分添加颜色
+	
+<span class="token function">grep</span> <span class="token string">&quot;我要找什么&quot;</span> /tmp/test.txt
+<span class="token comment">#排除 -v，排除我要找的东西</span>
+
+<span class="token function">grep</span> -v &quot;我要找什么 /tmp/test.txt
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br></div></div><p>例题，找出/etc/passwd下root用户所在行，以及行号，显示颜色</p> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token function">cat</span> /etc/passwd <span class="token operator">|</span><span class="token function">grep</span> <span class="token string">'^root'</span> --color<span class="token operator">=</span>auto -n
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br></div></div><p>找出/etc/passwd所有不允许登录的用户</p> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token function">grep</span> /sbin/nologin /etc/passwd
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br></div></div><p>找到/etc/passwd的所有与mysql有关行，行号</p> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token function">cat</span> /etc/passwd <span class="token operator">|</span><span class="token function">grep</span> <span class="token string">'mysql'</span> -n
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br></div></div><h3 id="_2-4head、tail查看文件"><a href="#_2-4head、tail查看文件" class="header-anchor">#</a> 2.4head、tail查看文件</h3> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>head显示文件前几行，默认前10行
+tail显示文件后几行，默认后10行
+<span class="token comment">#查看前两行</span>
+<span class="token function">head</span> -2 /tmp/oldboy.txt
+<span class="token comment">#查看后两行</span>
+<span class="token function">tail</span> -2 /tmp/oldboy.txt
+<span class="token comment">#持续刷新显示</span>
+<span class="token function">tail</span> -f xx.log
+<span class="token comment">#显示文件10-30行</span>
+<span class="token function">head</span> -30 /tmp/oldboy.txt <span class="token operator">|</span><span class="token function">tail</span> -21
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br></div></div><h3 id="_2-5alias别名命令"><a href="#_2-5alias别名命令" class="header-anchor">#</a> 2.5alias别名命令</h3> <p>Linux在使用rm（删除）、cp（覆盖）、mv（搬家）等命令的时候，必须非常小心，因为这些命令都是“炸弹”，想必大家都听过“删库到跑路”，一言不合“rm -rf /”，假如你真的这么做了，那么。。。上帝保佑你</p> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>Linux如何提示你，在使用这些命令时候，提醒你小心呢？
+<span class="token comment">#查看系统别名</span>
+<span class="token builtin class-name">alias</span>
+默认别名
+<span class="token builtin class-name">alias</span> <span class="token assign-left variable">cp</span><span class="token operator">=</span><span class="token string">'cp -i'</span>
+<span class="token builtin class-name">alias</span> <span class="token assign-left variable">egrep</span><span class="token operator">=</span><span class="token string">'egrep --color=auto'</span>
+<span class="token builtin class-name">alias</span> <span class="token assign-left variable">fgrep</span><span class="token operator">=</span><span class="token string">'fgrep --color=auto'</span>
+<span class="token builtin class-name">alias</span> <span class="token assign-left variable">grep</span><span class="token operator">=</span><span class="token string">'grep --color=auto'</span>
+<span class="token builtin class-name">alias</span> l.<span class="token operator">=</span><span class="token string">'ls -d .* --color=auto'</span>
+<span class="token builtin class-name">alias</span> <span class="token assign-left variable">ll</span><span class="token operator">=</span><span class="token string">'ls -l --color=auto'</span>
+<span class="token builtin class-name">alias</span> <span class="token assign-left variable">ls</span><span class="token operator">=</span><span class="token string">'ls --color=auto'</span>
+<span class="token builtin class-name">alias</span> <span class="token assign-left variable">mv</span><span class="token operator">=</span><span class="token string">'mv -i'</span>
+<span class="token builtin class-name">alias</span> <span class="token assign-left variable">rm</span><span class="token operator">=</span><span class="token string">'rm -i'</span>
+<span class="token builtin class-name">alias</span> <span class="token assign-left variable">which</span><span class="token operator">=</span><span class="token string">'alias | /usr/bin/which --tty-only --read-alias --show-dot --show-tilde'</span>
+别名作用是：
+我们在linux中使用cp时候相当于执行了cp -i
+-i：删除已有文件或目录之前先询问用户；
+<span class="token comment">#别名用比较危险的操作,防止你犯错</span>
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br><span class="line-number">14</span><br><span class="line-number">15</span><br><span class="line-number">16</span><br><span class="line-number">17</span><br><span class="line-number">18</span><br></div></div><p><strong>rm设置别名</strong></p> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token comment">#设置rm别名</span>
+<span class="token builtin class-name">alias</span> <span class="token assign-left variable">rm</span><span class="token operator">=</span><span class="token string">'echo do not use rm'</span>
+
+<span class="token comment">#设置别名永久生效,写入到/etc/profile(针对登录用户的合同，设置环境变量)</span>
+<span class="token function">vim</span> /etc/profile <span class="token comment">#编辑文件</span>
+G　　快速到达最后一行
+o　　当前行下一行，创建一个新行，进入编辑模式
+<span class="token builtin class-name">alias</span> <span class="token assign-left variable">rm</span><span class="token operator">=</span><span class="token string">'echo do not use rm'</span>
+
+<span class="token builtin class-name">source</span> /etc/profile <span class="token comment">#读取文件（合同生效）</span>
+---------------
+
+<span class="token comment">#取消别名</span>
+<span class="token builtin class-name">unalias</span> <span class="token function">rm</span>
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br><span class="line-number">14</span><br></div></div><h3 id="_2-6which查找命令"><a href="#_2-6which查找命令" class="header-anchor">#</a> 2.6which查找命令</h3> <div class="language- line-numbers-mode"><pre class="language-text"><code>which命令用于查找并显示给定命令的绝对路径，环境变量PATH中保存了查找命令时需要遍历的目录。
+which指令会在环境变量$PATH设置的目录里查找符合条件的文件。
+也就是说，使用which命令，就可以看到某个系统命令是否存在，以及执行的到底是哪一个位置的命令。
+which pwd
+which python
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br></div></div><p>实例</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>which python       #python命令在哪/usr/bin/python    #命令文件绝对路径
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br></div></div><h3 id="_2-7-whereis"><a href="#_2-7-whereis" class="header-anchor">#</a> 2.7.whereis</h3> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token function">whereis</span> <span class="token comment"># 用于查找文件</span>
+
+<span class="token function">whereis</span> redis
+<span class="token operator">&gt;&gt;</span> redis: /etc/redis.conf
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br></div></div><h3 id="_2-8scp远程传输命令"><a href="#_2-8scp远程传输命令" class="header-anchor">#</a> 2.8scp远程传输命令</h3> <p>Linux scp命令用于Linux之间复制文件和目录。</p> <p>scp是 secure copy的缩写, scp是linux系统下基于ssh登陆进行安全的远程文件拷贝命令。</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>语法
+scp 【可选参数】 本地源文件 远程文件标记
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br></div></div><p>参数</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>-r: 递归复制整个目录
+-v: 详细方式输出
+-q: 不显示传输进度条
+-C: 允许压缩
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br></div></div><p>实例</p> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token comment">#传输本地文件到远程地址</span>
+<span class="token function">scp</span> 本地文件  远程用户名@远程ip:远程文件夹/
+<span class="token function">scp</span> 本地文件  远程用户名@远程ip:远程文件夹/远程文件名
+<span class="token function">scp</span> /tmp/test.py root@192.168.1.155:/home/
+<span class="token function">scp</span> /tmp/test.py root@192.168.1.155:/home/test.py
+
+<span class="token function">scp</span> -r  本地文件夹  远程用户名@远程ip:远程文件夹/
+<span class="token function">scp</span> -r /tmp/test root@192.168.1.155:/home/test
+<span class="token comment">#复制远程文件到本地</span>
+<span class="token function">scp</span> root@192.168.1.155:/home/test.txt /tmp/test.txt
+<span class="token function">scp</span> -r root@192.168.1.155:/home/test /home/
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br></div></div><h3 id="_2-9du统计文件大小"><a href="#_2-9du统计文件大小" class="header-anchor">#</a> 2.9du统计文件大小</h3> <p>Linux du命令用于显示目录或文件的大小。</p> <p>du会显示指定的目录或文件所占用的磁盘空间。</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>用法du 【参数】【文件或目录】-s 显示总计-h 以k，M,G为单位显示，可读性强
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br></div></div><p>实例</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>显示目录或文件所占空间#什么都不跟，代表显示当前目录所有文件大小du   
+#显示/home的总大小
+du -h /home
+du -h --max-depth=1
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br></div></div><h3 id="_2-10top系统负载查看"><a href="#_2-10top系统负载查看" class="header-anchor">#</a> 2.10top系统负载查看</h3> <p>top 命令用于动态地监视进程活动与系统负载等信息</p> <p><img src="/pantong1993/assets/img/image-20200818101450429.88453d57.png" alt="image-20200818101450429"></p> <p>分析图片</p> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>第一行 <span class="token punctuation">(</span>uptime<span class="token punctuation">)</span>
+系统时间 主机运行时间 用户连接数<span class="token punctuation">(</span>who<span class="token punctuation">)</span> 系统1，5，15分钟的平均负载
+第二行:进程信息
+进程总数 正在运行的进程数 睡眠的进程数 停止的进程数 僵尸进程数
+第三行:cpu信息
+<span class="token number">0.2</span> us：用户空间所占CPU百分比
+<span class="token number">0.2</span> sy：内核空间占用CPU百分比
+<span class="token number">0.0</span> ni：用户进程空间内改变过优先级的进程占用CPU百分比
+<span class="token number">99.7</span> id：空闲CPU百分比
+<span class="token number">0.0</span> wa：等待输入输出的CPU时间百分比
+<span class="token number">0.0</span> hi：硬件CPU中断占用百分比
+<span class="token number">0.0</span> si：软中断占用百分比
+<span class="token number">0.0</span> st：虚拟机占用百分比
+第四行：内存信息（与第五行的信息类似与free命令）
+<span class="token number">8053444</span> total：物理内存总量
+<span class="token number">7779224</span> used：已使用的内存总量
+<span class="token number">274220</span> free：空闲的内存总量（free+used<span class="token operator">=</span>total）
+<span class="token number">359212</span> buffers：用作内核缓存的内存量
+第五行：swap信息
+<span class="token number">8265724</span> total：交换分区总量
+<span class="token number">33840</span> used：已使用的交换分区总量
+<span class="token number">8231884</span> free：空闲交换区总量
+<span class="token number">4358088</span> cached Mem：缓冲的交换区总量，内存中的内容被换出到交换区，然后又被换入到内存，但是使用过的交换区没有被覆盖，交换区的这些内容已存在于内存中的交换区的大小，相应的内存再次被换出时可不必再对交换区写入。
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br><span class="line-number">14</span><br><span class="line-number">15</span><br><span class="line-number">16</span><br><span class="line-number">17</span><br><span class="line-number">18</span><br><span class="line-number">19</span><br><span class="line-number">20</span><br><span class="line-number">21</span><br><span class="line-number">22</span><br><span class="line-number">23</span><br></div></div><h3 id="_2-11linux时间同步"><a href="#_2-11linux时间同步" class="header-anchor">#</a> 2.11Linux时间同步</h3> <p>linux的date命令可以显示当前时间或者设置系统时间</p> <p>查看当前时间</p> <p><img src="data:image/png;base64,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" alt="image-20200818101703852"></p> <p>格式化输出</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>-d    --date=string    显示指定的时间，而不是当前时间
+以年-月-日显示当前时间
+date +&quot;%Y-%m-%d&quot;
+以年-月-日 时分秒 显示当前时间
+date +&quot;%Y-%m-%d %T&quot;
+在Linux下系统时间和硬件时间不会自动同步，在Linux运行过程中，系统时间和硬件时间以异步的方式运行，互不干扰。
+硬件时间的运行，是靠Bios电池来运行，而系统时间是用CPU tick来维持的。
+在系统开机时候，会从Bios中获取硬件时间，设置为系统时间
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br></div></div><p>硬件始终的查看</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>[root@localhost ~]# hwclock 
+2020年08月18日 星期二 10时17分46秒  -0.698672 秒
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br></div></div><p>同步系统时间和硬件时间，可以用hwclock命令</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>//以系统时间为基准，修改硬件时间
+[root@oldboy_python ~ 10:29:07]#hwclock -w
+//以硬件时间为基准，修改系统时间
+[root@oldboy_python ~ 10:29:21]#hwclock -s
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br></div></div><p><strong>设置时区</strong></p> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>tzselect  <span class="token comment"># 根据提示进行即可</span>
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br></div></div><p><strong>注意:设值时区之后crontab需要修改对应时区</strong></p> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token comment"># crontab不执行的bug,时区不一致,在/etc/crontab 文件添加:</span>
+
+<span class="token assign-left variable">CRON_TZ</span><span class="token operator">=</span>Asia/Shanghai
+<span class="token assign-left variable">TZ</span><span class="token operator">=</span>Asia/Shanghai
+
+<span class="token comment"># 注意查看日志:地址 ls /var/log/cron*</span>
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br></div></div><h3 id="_2-12ntp时间服务器"><a href="#_2-12ntp时间服务器" class="header-anchor">#</a> 2.12Ntp时间服务器</h3> <div class="language- line-numbers-mode"><pre class="language-text"><code>时间对于人类来说是密不可少的，时间就是金钱。因此对于服务器时间的把控非常重要，如果系统的时间不对，那么对于每一个文件的操作都是错误的。
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br></div></div><p>关于时间服务器的配置文件，有如下几种</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>/bin/date     用于 Linux 时间 (软件时钟) 的修改与显示的指令；
+/sbin/hwclock　　用于 BIOS 时钟 (硬件时钟) 的修改与显示的指令。 这是一个 root 才能执行的指令，因为 Linux 系统上面 BIOS 时间与 Linux 系统时间是分开的，所以使用 date 这个指令调整了时间之后，还需要使用 hwclock 才能将修改过后的时间写入 BIOS 当中！
+/usr/sbin/ntpd： 主要提供 NTP 服务的程序啰！配置文件为 /etc/ntp.conf
+/usr/sbin/ntpdate： 用于客户端的时间校正，如果你没有要启用 NTP 而仅想要使用 NTP Client 功能的话，那么只会用到这个指令而已啦！
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br></div></div><p>由于我们只需要用作客户端更新时间</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>ntpdate -u ntp.aliyun.com
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br></div></div><h3 id="_2-13wget下载命令"><a href="#_2-13wget下载命令" class="header-anchor">#</a> 2.13wget下载命令</h3> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>wget命令用于在终端下载网络文件
+参数是 <span class="token function">wget</span> <span class="token punctuation">[</span>参数<span class="token punctuation">]</span> 下载地址
+<span class="token function">wget</span> https://www.python.org/ftp/python/3.7.0/Python-3.7.0.tgz
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br></div></div><h2 id="_3-开发常用命令"><a href="#_3-开发常用命令" class="header-anchor">#</a> 3.开发常用命令</h2> <h3 id="_3-1网络"><a href="#_3-1网络" class="header-anchor">#</a> 3.1网络</h3> <p>Linux的网络功能相当强悍，一时之间我们无法了解所有的网络命令，在配置服务器基础环境时，先了解下网络参数设定命令。</p> <ul><li>ifconfig　　查询、设置网卡和ip等参数</li> <li>ifup,ifdown 脚本命令，更简单的方式启动关闭网络</li> <li>ip　　符合指令，直接修改上述功能</li></ul> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>在我们刚装好linux的时候，需要用xshell进行远程连接，那就得获取ip地址，有时候网卡默认是没启动的，Linux也就拿不到ip地址，因此我们得手动启动网卡
+<span class="token comment">#编辑网卡配置文件</span>
+<span class="token function">vim</span> /etc/sysconfig/network-scripts/ifcfg-eth0 
+<span class="token comment">#修改配置参数</span>
+<span class="token assign-left variable">ONBOOT</span><span class="token operator">=</span>yes
+然后重启systemctl restart network
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br></div></div><ul><li>网卡配置文件解析</li></ul> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>网络接口配置文件：
+/etc/sysconfig/network-scripts/ifcfg-INTERFACE_NAME
+<span class="token assign-left variable">DEVICE</span><span class="token operator">=</span>: 关联的设备名称，要与文件名的后半部“INTERFACE_NAME”保持一致<span class="token punctuation">;</span> 
+<span class="token assign-left variable">BOOTPROTO</span><span class="token operator">=</span><span class="token punctuation">{</span>static<span class="token operator">|</span>none<span class="token operator">|</span>dhcp<span class="token operator">|</span>bootp<span class="token punctuation">}</span>: 引导协议；要使用静态地址，使用static或none；dhcp表示使用DHCP服务器获取地址；
+<span class="token assign-left variable">IPADDR</span><span class="token operator">=</span>: IP地址
+<span class="token assign-left variable">NETMASK</span><span class="token operator">=</span>：子网掩码
+<span class="token assign-left variable">GATEWAY</span><span class="token operator">=</span>：设定默认网关；
+<span class="token assign-left variable">ONBOOT</span><span class="token operator">=</span>：开机时是否自动激活此网络接口；
+<span class="token assign-left variable">HWADDR</span><span class="token operator">=</span>： 硬件地址，要与硬件中的地址保持一致；可省；
+<span class="token assign-left variable">USERCTL</span><span class="token operator">=</span><span class="token punctuation">{</span>yes<span class="token operator">|</span>no<span class="token punctuation">}</span>: 是否允许普通用户控制此接口；
+<span class="token assign-left variable">PEERDNS</span><span class="token operator">=</span><span class="token punctuation">{</span>yes<span class="token operator">|</span>no<span class="token punctuation">}</span>: 是否在BOOTPROTO为dhcp时接受由DHCP服务器指定的DNS地址；
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br></div></div><ul><li>启停网络服务</li></ul> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>启动/关闭一块网卡
+ifup和ifdown是直接连接到/etc/sysconfig/network-scripts目录下搜索对应的网卡文件，例如ifcfg-eth0然后加以设置
+<span class="token function">ifup</span> eth0
+<span class="token function">ifdown</span> eth0
+启停网络服务
+/etc/init.d/network start/stop/restart
+系统服务管理命令
+systemctl restart/start/stop network
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br></div></div><h3 id="_3-2查看系统版本信息"><a href="#_3-2查看系统版本信息" class="header-anchor">#</a> 3.2查看系统版本信息</h3> <div class="language- line-numbers-mode"><pre class="language-text"><code>#查看系统版本信息
+cat /etc/redhat-release 
+CentOS Linux release 7.4.1708 (Core) 
+#查看内核版本号
+uname -r
+3.10.0-693.el7.x86_64
+#查看系统多少位
+uname -m
+x86_64
+#查看内核所有信息
+uname -a
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br></div></div><h3 id="_3-3ln软连接"><a href="#_3-3ln软连接" class="header-anchor">#</a> 3.3ln软连接</h3> <p>软连接也叫做符号链接，类似于windows的快捷方式。</p> <p>常用于安装软件的快捷方式配置，如python，nginx等</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>ln -s 目标文件  软连接名
+
+1.存在文件/tmp/test.txt
+[root@master tmp]# ls -l
+-rw-r--r-- 1 root root     10 10月 15 21:23 test.txt
+
+2.在/home目录中建立软连接，指向/tmp/test.txt文件
+ln -s /tmp/test.txt my_test
+
+3.查看软连接信息
+lrwxrwxrwx 1 root root 13 10月 15 21:35 my_test -&gt; /tmp/test.txt
+
+4.通过软连接查看文件
+cat my_test
+my_test只是/tmp/test.txt的一个别名，因此删除my_test不会影响/tmp/test.txt，但是删除了本尊，
+快捷方式就无意义不存在了
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br><span class="line-number">14</span><br><span class="line-number">15</span><br><span class="line-number">16</span><br></div></div><h3 id="_3-4tar解压命令"><a href="#_3-4tar解压命令" class="header-anchor">#</a> 3.4tar解压命令</h3> <p>人们发明了各种各样的包，无论是双肩包，或者是装在口袋，都是为了让“文件”更方便携带。linux的文件打包工具最出名的是tar。</p> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>tar<span class="token punctuation">(</span>选项<span class="token punctuation">)</span><span class="token punctuation">(</span>参数<span class="token punctuation">)</span>
+-A或--catenate：新增文件到以存在的备份文件；
+-B：设置区块大小；
+-c或--create：建立新的备份文件；
+-C <span class="token operator">&lt;</span>目录<span class="token operator">&gt;</span>：这个选项用在解压缩，若要在特定目录解压缩，可以使用这个选项。
+-d：记录文件的差别；
+-x或--extract或--get：从备份文件中还原文件；
+-t或--list：列出备份文件的内容；
+-z或--gzip或--ungzip：通过gzip指令处理备份文件；
+-Z或--compress或--uncompress：通过compress指令处理备份文件；
+-f<span class="token operator">&lt;</span>备份文件<span class="token operator">&gt;</span>或--file<span class="token operator">=</span><span class="token operator">&lt;</span>备份文件<span class="token operator">&gt;</span>：指定备份文件；
+-v或--verbose：显示指令执行过程；
+-r：添加文件到已经压缩的文件；
+-u：添加改变了和现有的文件到已经存在的压缩文件；
+-j：支持bzip2解压文件；
+-v：显示操作过程；
+-l：文件系统边界设置；
+-k：保留原有文件不覆盖；
+-m：保留文件不被覆盖；
+-w：确认压缩文件的正确性；
+-p或--same-permissions：用原来的文件权限还原文件；
+-P或--absolute-names：文件名使用绝对名称，不移除文件名称前的“/”号；
+-N <span class="token operator">&lt;</span>日期格式<span class="token operator">&gt;</span> 或 --newer<span class="token operator">=</span><span class="token operator">&lt;</span>日期时间<span class="token operator">&gt;</span>：只将较指定日期更新的文件保存到备份文件里；
+--exclude<span class="token operator">=</span><span class="token operator">&lt;</span>范本样式<span class="token operator">&gt;</span>：排除符合范本样式的文件。
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br><span class="line-number">14</span><br><span class="line-number">15</span><br><span class="line-number">16</span><br><span class="line-number">17</span><br><span class="line-number">18</span><br><span class="line-number">19</span><br><span class="line-number">20</span><br><span class="line-number">21</span><br><span class="line-number">22</span><br><span class="line-number">23</span><br><span class="line-number">24</span><br></div></div><p>实例</p> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token function">tar</span> -zxvf Python-3.7.0b3.tgz <span class="token comment">#解压</span>
+
+<span class="token function">tar</span> -czvf web.tar.gz web <span class="token comment">#压缩web文件夹</span>
+
+上述命令等于 <span class="token function">tar</span> -cvf web.tar web
+　　　　　　  <span class="token function">gzip</span> oldboy.tar
+　　　　　　  
+<span class="token function">tar</span> -cf all_pic.tar *.jpg <span class="token comment">#压缩当前目录所有jpg结尾的文件</span>
+<span class="token function">tar</span> -xjf xx.tar.bz2　　<span class="token comment">#解压缩bz2结尾的文件</span>
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br></div></div><h3 id="_3-5netstat命令"><a href="#_3-5netstat命令" class="header-anchor">#</a> 3.5netstat命令</h3> <div class="language- line-numbers-mode"><pre class="language-text"><code>netstat命令用来打印Linux中网络系统的状态信息，可让你得知整个Linux系统的网络情况。
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br></div></div><p>语法【选项】</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>netstat [选项]
+-t或--tcp：显示TCP传输协议的连线状况；
+-u或--udp：显示UDP传输协议的连线状况；
+-n或--numeric：直接使用ip地址，而不通过域名服务器；
+-l或--listening：显示监控中的服务器的Socket；
+-p或--programs：显示正在使用Socket的程序识别码和程序名称；
+-a或--all：显示所有连线中的Socket；
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br></div></div><p>实例</p> <p><img src="/pantong1993/assets/img/image-20200818104649884.e37dfc78.png" alt="image-20200818104649884"></p> <div class="language- line-numbers-mode"><pre class="language-text"><code>[root@localhost ~]# netstat -ntlp
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name    
+tcp        0      0 0.0.0.0:5555            0.0.0.0:*               LISTEN      2679/python3.6      
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      1045/sshd           
+tcp        0      0 127.0.0.1:25            0.0.0.0:*               LISTEN      1505/master         
+tcp        0      0 0.0.0.0:8070            0.0.0.0:*               LISTEN      2707/python3.6      
+tcp        0      0 127.0.0.1:5000          0.0.0.0:*               LISTEN      2130/docker-proxy   
+tcp        0      0 0.0.0.0:3306            0.0.0.0:*               LISTEN      1417/mysqld         
+tcp        0      0 0.0.0.0:6379            0.0.0.0:*               LISTEN      1047/redis-server 0 
+tcp        0      0 0.0.0.0:8080            0.0.0.0:*               LISTEN      2610/python3.6      
+tcp        0      0 127.0.0.1:8081          0.0.0.0:*               LISTEN      2167/docker-proxy   
+tcp6       0      0 :::5555                 :::*                    LISTEN      2679/python3.6      
+tcp6       0      0 :::22                   :::*                    LISTEN      1045/sshd           
+tcp6       0      0 ::1:25                  :::*                    LISTEN      1505/master         
+tcp6       0      0 :::7300                 :::*                    LISTEN      2156/docker-proxy   
+tcp6       0      0 :::2222                 :::*                    LISTEN      2150/docker-proxy 
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br><span class="line-number">14</span><br><span class="line-number">15</span><br><span class="line-number">16</span><br><span class="line-number">17</span><br></div></div><h3 id="_3-6ps命令"><a href="#_3-6ps命令" class="header-anchor">#</a> 3.6ps命令</h3> <p><strong>ps命令</strong>用于报告当前系统的进程状态。可以搭配<a href="http://man.linuxde.net/kill" target="_blank" rel="noopener noreferrer">kill<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" x="0px" y="0px" viewBox="0 0 100 100" width="15" height="15" class="icon outbound"><path fill="currentColor" d="M18.8,85.1h56l0,0c2.2,0,4-1.8,4-4v-32h-8v28h-48v-48h28v-8h-32l0,0c-2.2,0-4,1.8-4,4v56C14.8,83.3,16.6,85.1,18.8,85.1z"></path> <polygon fill="currentColor" points="45.7,48.7 51.3,54.3 77.2,28.5 77.2,37.2 85.2,37.2 85.2,14.9 62.8,14.9 62.8,22.9 71.5,22.9"></polygon></svg></a>指令随时中断、删除不必要的程序。ps命令是最基本同时也是非常强大的进程查看命令，使用该命令可以确定有哪些进程正在运行和运行的状态、进程是否结束、进程有没有僵死、哪些进程占用了过多的资源等等，总之大部分信息都是可以通过执行该命令得到的。</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>ps  (参数)
+-e显示所有程序
+-f 显示UID等详细信息
+ps -ef|grep mysql
+ps -ef|grep redis-server
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br></div></div><h3 id="_3-7kill命令"><a href="#_3-7kill命令" class="header-anchor">#</a> 3.7Kill命令</h3> <div class="language- line-numbers-mode"><pre class="language-text"><code>kill命令用来删除执行中的程序或工作。kill可将指定的信息送至程序。
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br></div></div><p>选项</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>-a：当处理当前进程时，不限制命令名和进程号的对应关系；
+-l &lt;信息编号&gt;：若不加&lt;信息编号&gt;选项，则-l参数会列出全部的信息名称；
+-p：指定kill 命令只打印相关进程的进程号，而不发送任何信号；
+-s &lt;信息名称或编号&gt;：指定要送出的信息；
+-u：指定用户。
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br></div></div><p>只有第9种信号(SIGKILL)才可以无条件终止进程，其他信号进程都有权利忽略，<strong>下面是常用的信号：</strong></p> <div class="language- line-numbers-mode"><pre class="language-text"><code>HUP     1    终端断线
+INT     2    中断（同 Ctrl + C）
+QUIT    3    退出（同 Ctrl + \）
+TERM   15    终止
+KILL    9    强制终止
+CONT   18    继续（与STOP相反， fg/bg命令）
+STOP   19    暂停（同 Ctrl + Z）
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br></div></div><p>实例</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>先用ps查找进程，然后用kill杀掉：
+ps -ef | grep vim
+root      3268  2884  0 16:21 pts/1    00:00:00 vim install.log
+root      3370  2822  0 16:21 pts/0    00:00:00 grep vim
+kill 3268
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br></div></div><h3 id="_3-8pkill杀死进程"><a href="#_3-8pkill杀死进程" class="header-anchor">#</a> 3.8pkill杀死进程</h3> <p>pkill命令可以按照进程名杀死进程。pkill和killall应用方法差不多，也是直接杀死运行中的程序；如果您想杀掉单个进程，请用kill来杀掉。</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>pkill nginx
+pkill uwsgi
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br></div></div><h3 id="_3-9selinux防火墙"><a href="#_3-9selinux防火墙" class="header-anchor">#</a> 3.9selinux防火墙</h3> <p>SELinux(Security-Enhanced Linux) 是美国国家安全局（NSA）对于强制访问控制的实现，这个功能管理员又爱又恨，大多数生产环境也是关闭的做法，安全手段使用其他方法。</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>大多数ssh连接不上虚拟机，都是因为防火墙和selinux阻挡了
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br></div></div><p>永久关闭方式：</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>1.修改配置文件，永久生效关闭selinux
+cp /etc/selinux/config /etc/selinux/config.bak #修改前备份
+2.修改方式可以vim编辑,找到
+# This file controls the state of SELinux on the system.
+# SELINUX= can take one of these three values:
+#     enforcing - SELinux security policy is enforced.
+#     permissive - SELinux prints warnings instead of enforcing.
+#     disabled - No SELinux policy is loaded.
+SELINUX=disabled
+3.用sed替换
+sed -i 's/SELINUX=enforcing/SELINUX=disabled/' /etc/selinux/config
+4.检查状态
+grep &quot;SELINUX=disabled&quot; /etc/selinux/config
+#出现结果即表示修改成功
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br><span class="line-number">14</span><br></div></div><p>临时关闭selinux(命令行修改，重启失效)：</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>getenforce #获取selinux状态
+#修改selinux状态
+setenforce 
+usage:  setenforce [ Enforcing | Permissive | 1 | 0 ]
+数字0 表示permissive，给出警告，不会阻止，等同disabled
+数字1表示enforcing，表示开启
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br></div></div><p>Tip:</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>修改selinux配置后，想要生效还得重启系统，技巧就是（修改配置文件+命令行修改，达到立即生效）生产环境的服务器是禁止随意重启的！！！！
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br></div></div><h3 id="_3-10iptables防火墙"><a href="#_3-10iptables防火墙" class="header-anchor">#</a> 3.10iptables防火墙</h3> <p>在学习阶段，关闭防火墙可以更方便的学习，在企业环境中，一般只有配置外网ip的linux服务器才会开启防火墙，但是对于高并发流量的业务服务器仍然是不能开启的，会有很大性能损失，因此需要更nb的硬件防火墙。</p> <p>关闭防火墙具体操作如下：hostnamectl设置主机名</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>centos7默认已经使用firewall作为防火墙了
+1.关闭防火墙
+systemctl status firewalld #查看防火墙状态
+systemctl stop firewalld    #关闭防火墙
+systemctl disable firewalld#关闭防火墙开机启动
+systemctl is-enabled firewalld.service#检查防火墙是否启动
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br></div></div><p><strong>开放端口</strong></p> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>firewall-cmd --zone<span class="token operator">=</span>public --add-port<span class="token operator">=</span><span class="token number">8080</span>/tcp --permanent
+
+systemctl restart firewalld
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br></div></div><h3 id="_3-11dns"><a href="#_3-11dns" class="header-anchor">#</a> 3.11DNS</h3> <div class="language- line-numbers-mode"><pre class="language-text"><code>DNS（Domain Name System，域名系统），万维网上作为域名和IP地址相互映射的一个分布式数据库，能够使用户更方便的访问互联网，而不用去记住能够被机器直接读取的IP数串。
+通过域名，最终得到该域名对应的IP地址的过程叫做域名解析（或主机名解析）。
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br></div></div><ul><li>配置文件</li></ul> <div class="language- line-numbers-mode"><pre class="language-text"><code>配置文件
+cat /etc/resolv.conf
+#dns服务器地址
+nameserver 119.29.29.29
+nameserver 223.5.5.5
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br></div></div><ul><li>hosts</li></ul> <div class="language- line-numbers-mode"><pre class="language-text"><code>指定本地解析：
+/etc/hosts
+主机IP    主机名    主机别名
+127.0.0.1        www.baidu.com
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br></div></div><h3 id="_3-12nslookup命令"><a href="#_3-12nslookup命令" class="header-anchor">#</a> 3.12nslookup命令</h3> <p><strong>nslookup命令</strong>是常用域名查询工具，就是查DNS信息用的命令。</p> <p>nslookup4有两种工作模式，即“交互模式”和“非交互模式”。在“交互模式”下，用户可以向域名服务器查询各类主机、域名的信息，或者输出域名中的主机列表。而在“非交互模式”下，用户可以针对一个主机或域名仅仅获取特定的名称或所需信息。</p> <p>进入交互模式，直接输入nslookup命令，不加任何参数，则直接进入交互模式，此时nslookup会连接到默认的域名服务器（即<code>/etc/resolv.conf</code>的第一个dns地址）。或者输入<code>nslookup -nameserver/ip</code>。进入非交互模式，就直接输入<code>nslookup 域名</code>就可以了。</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>#解析
+nslookup www.baidu.com
+
+# 安装
+yum  provides  */nslookup
+yum install -y bind-utils
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br></div></div><h2 id="_4-权限"><a href="#_4-权限" class="header-anchor">#</a> 4.权限</h2> <h3 id="_4-1用户"><a href="#_4-1用户" class="header-anchor">#</a> 4.1用户</h3> <h4 id="_1-创建用户"><a href="#_1-创建用户" class="header-anchor">#</a> 1.创建用户</h4> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token comment">#添加用户</span>
+<span class="token function">useradd</span> xiaoming
+<span class="token comment">#设置密码       </span>
+<span class="token function">passwd</span> xiaoming
+root用户可以修改其他所有人的密码，且不需要验证
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br></div></div><h4 id="_2-创建用户组"><a href="#_2-创建用户组" class="header-anchor">#</a> 2.创建用户组</h4> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token function">groupadd</span> it_dep
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br></div></div><h4 id="_3-删除用户"><a href="#_3-删除用户" class="header-anchor">#</a> 3.删除用户</h4> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>-f     强制删除用户
+-r     同时删除用户以及家目录
+<span class="token function">userdel</span> -r xiaoming
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br></div></div><h4 id="_4-切换用户"><a href="#_4-切换用户" class="header-anchor">#</a> 4.切换用户</h4> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>su命令可以切换用户身份的需求，
+<span class="token function">su</span> - username
+su命令中间的-号很重要，意味着完全切换到新的用户，即环境变量信息也变更为新用户的信息
+<span class="token comment">#先看下当前用户（我是谁）</span>
+<span class="token function">whoami</span>
+<span class="token comment">#切换用户</span>
+<span class="token function">su</span> - oldboy
+<span class="token comment">#退出用户登录</span>
+<span class="token builtin class-name">logout</span>
+ctrl + d
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br></div></div><h4 id="_5-sudo"><a href="#_5-sudo" class="header-anchor">#</a> 5.sudo</h4> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token function">sudo</span> 【选项】【参数】
+-b：在后台执行指令；
+-h：显示帮助；
+-H：将<span class="token environment constant">HOME</span>环境变量设为新身份的<span class="token environment constant">HOME</span>环境变量；
+-k：结束密码的有效期限，也就是下次再执行sudo时便需要输入密码；。
+-l：列出目前用户可执行与无法执行的指令；
+-p：改变询问密码的提示符号；
+-s<span class="token operator">&lt;</span>shell<span class="token operator">&gt;</span>：执行指定的shell；
+-u<span class="token operator">&lt;</span>用户<span class="token operator">&gt;</span>：以指定的用户作为新的身份。若不加上此参数，则预设以root作为新的身份；
+-v：延长密码有效期限5分钟；
+-V ：显示版本信息。
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br></div></div><ul><li>赋予用户sudo权限</li></ul> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token comment"># visudo 编辑sudoers文件</span>
+写入
+<span class="token comment"># Allow root to run any commands anywhere</span>
+root    <span class="token assign-left variable">ALL</span><span class="token operator">=</span><span class="token punctuation">(</span>ALL<span class="token punctuation">)</span>       ALL
+xiaoming  <span class="token assign-left variable">ALL</span><span class="token operator">=</span><span class="token punctuation">(</span>ALL<span class="token punctuation">)</span>       ALL   <span class="token comment">#允许xiaoming在任何地方，执行任何命令</span>
+
+此时切换xiaoming用户
+<span class="token comment">#su命令用于切换当前用户身份到其他用户身份，变更时须输入所要变更的用户帐号与密码。</span>
+<span class="token function">su</span> xiaoming
+已经可以使用sudo <span class="token function">ls</span> /root 命令
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br></div></div><h3 id="_4-2文件"><a href="#_4-2文件" class="header-anchor">#</a> 4.2文件</h3> <h4 id="_1-文件权限"><a href="#_1-文件权限" class="header-anchor">#</a> 1.文件权限</h4> <p>Linux权限的目的是（保护账户的资料）</p> <p>Linux权限主要依据三种身份来决定：</p> <ul><li>user/owner 文件使用者,文件属于哪个用户</li> <li>group 属组,文件属于哪个组</li> <li>others 既不是user，也不再group，就是other，其他人</li></ul> <div class="language- line-numbers-mode"><pre class="language-text"><code>在Linux中，每个文件都有所属的所有者，和所有组，并且规定了文件的所有者，所有组以及其他人对文件的，可读，可写，可执行等权限。
+对于目录的权限来说，可读是读取目录文件列表，可写是表示在目录内新增，修改，删除文件。可执行表示可以进入目录
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br></div></div><h4 id="_2-如何查看权限"><a href="#_2-如何查看权限" class="header-anchor">#</a> 2.如何查看权限</h4> <p>使用一条命令查看权限</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>ls -l /var/log/mysqld.log
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br></div></div><p><img src="/pantong1993/assets/img/image-20200818111606042.98f4382a.png" alt="image-20200818111606042"></p> <p>解读上图：</p> <ol><li>权限，第一个字母为文件类型，后续9个字母，每3个一组，是三种身份的权限(属主, 属组, 其他人)</li> <li>文件链接数</li> <li>文件拥有者-属主</li> <li>文件拥有组-属组</li> <li>文件大小</li> <li>最后一次被修改的时间日期</li> <li>文件名</li></ol> <p>先来分析一下文件的类型</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>-    一般文件
+d    文件夹
+l    软连接（快捷方式）
+b    块设备，存储媒体文件为主
+c    代表键盘,鼠标等设备
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br></div></div><h4 id="_3-权限解读"><a href="#_3-权限解读" class="header-anchor">#</a> 3.权限解读</h4> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code>对于文件的权限
+r    read可读，可以用cat等命令查看
+w    write写入，可以编辑或者删除这个文件
+x    executable    可以执行
+
+对于文件夹的权限
+r    可以对此目录执行ls列出所有文件
+w    可以在这个目录创建文件
+x    可以cd进入这个目录，或者查看详细信息
+
+r    <span class="token builtin class-name">read</span>        <span class="token number">4</span>
+w    <span class="token function">write</span>       <span class="token number">2</span>
+x    execute     <span class="token number">1</span>
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br></div></div><h4 id="_4-id命令查看用户信息"><a href="#_4-id命令查看用户信息" class="header-anchor">#</a> 4.id命令查看用户信息</h4> <div class="language- line-numbers-mode"><pre class="language-text"><code>[root@localhost demo]# id xiaoming
+uid=1000(xiaoming) gid=1000(xiaoming) 组=1000(xiaoming)
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br></div></div><h4 id="_5-修改文件属性"><a href="#_5-修改文件属性" class="header-anchor">#</a> 5.修改文件属性</h4> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token comment"># chown 修改属主</span>
+<span class="token punctuation">[</span>root@localhost /tmp <span class="token number">16</span>:43:12<span class="token punctuation">]</span><span class="token comment">#chown root test.txt</span>
+
+<span class="token comment"># chgrp修改数组</span>
+<span class="token punctuation">[</span>root@localhost /tmp <span class="token number">16</span>:43:12<span class="token punctuation">]</span><span class="token comment">#chgrp root test.txt</span>
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br></div></div><h4 id="_6-修改权限chmod"><a href="#_6-修改权限chmod" class="header-anchor">#</a> 6.修改权限chmod</h4> <div class="language-shell line-numbers-mode"><pre class="language-shell"><code><span class="token function">chmod</span>  <span class="token punctuation">[</span>身份<span class="token punctuation">]</span>　　  <span class="token punctuation">[</span>参数<span class="token punctuation">]</span> 　　<span class="token punctuation">[</span>文件<span class="token punctuation">]</span>
+　　　　u<span class="token punctuation">(</span>user<span class="token punctuation">)</span>　　 +<span class="token punctuation">(</span>添加<span class="token punctuation">)</span>　　
+　　　　g<span class="token punctuation">(</span>group<span class="token punctuation">)</span>　  -<span class="token punctuation">(</span>减去<span class="token punctuation">)</span>
+　　　　o<span class="token punctuation">(</span>other<span class="token punctuation">)</span>　　<span class="token operator">=</span><span class="token punctuation">(</span>赋值<span class="token punctuation">)</span>
+　　　　a<span class="token punctuation">(</span>all<span class="token punctuation">)</span>
+<span class="token comment"># -R 递归修改(修改文件夹)</span>
+
+减去属主的写权限
+<span class="token function">chmod</span> u-w pyyu.txt
+
+<span class="token comment"># 直接设置数字</span>
+<span class="token function">chmod</span> <span class="token number">766</span> test.txt
+<span class="token comment"># 属主: 可读可写可执行</span>
+<span class="token comment"># 属组: 可读可写</span>
+<span class="token comment"># 其他人: 可读可写</span>
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br><span class="line-number">14</span><br><span class="line-number">15</span><br></div></div></div> <footer class="page-edit" style="display:none;"><!----> <div class="last-updated"><span class="prefix">Last Updated: </span> <span class="time">9/28/2020, 6:35:27 PM</span></div></footer> <!----> <!----> <!----></main> <!----></div></div></div></div><div class="global-ui"><div class="back-to-ceiling" style="right:1rem;bottom:6rem;width:2.5rem;height:2.5rem;border-radius:.25rem;line-height:2.5rem;display:none;" data-v-c6073ba8 data-v-c6073ba8><svg t="1574745035067" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="5404" class="icon" data-v-c6073ba8><path d="M526.60727968 10.90185116a27.675 27.675 0 0 0-29.21455937 0c-131.36607665 82.28402758-218.69155461 228.01873535-218.69155402 394.07834331a462.20625001 462.20625001 0 0 0 5.36959153 69.94390903c1.00431239 6.55289093-0.34802892 13.13561351-3.76865779 18.80351572-32.63518765 54.11355614-51.75690182 118.55860487-51.7569018 187.94566865a371.06718723 371.06718723 0 0 0 11.50484808 91.98906777c6.53300375 25.50556257 41.68394495 28.14064038 52.69160883 4.22606766 17.37162448-37.73630017 42.14135425-72.50938081 72.80769204-103.21549295 2.18761121 3.04276886 4.15646224 6.24463696 6.40373557 9.22774369a1871.4375 1871.4375 0 0 0 140.04691725 5.34970492 1866.36093723 1866.36093723 0 0 0 140.04691723-5.34970492c2.24727335-2.98310674 4.21612437-6.18497483 6.3937923-9.2178004 30.66633723 30.70611158 55.4360664 65.4791928 72.80769147 103.21549355 11.00766384 23.91457269 46.15860503 21.27949489 52.69160879-4.22606768a371.15156223 371.15156223 0 0 0 11.514792-91.99901164c0-69.36717486-19.13165746-133.82216804-51.75690182-187.92578088-3.42062944-5.66790279-4.76302748-12.26056868-3.76865837-18.80351632a462.20625001 462.20625001 0 0 0 5.36959269-69.943909c-0.00994388-166.08943902-87.32547796-311.81420293-218.6915546-394.09823051zM605.93803103 357.87693858a93.93749974 93.93749974 0 1 1-187.89594924 6.1e-7 93.93749974 93.93749974 0 0 1 187.89594924-6.1e-7z" p-id="5405" data-v-c6073ba8></path><path d="M429.50777625 765.63860547C429.50777625 803.39355007 466.44236686 1000.39046097 512.00932183 1000.39046097c45.56695499 0 82.4922232-197.00623328 82.5015456-234.7518555 0-37.75494459-36.9345906-68.35043303-82.4922232-68.34111062-45.57627738-0.00932239-82.52019037 30.59548842-82.51086798 68.34111062z" p-id="5406" data-v-c6073ba8></path></svg></div></div></div>
+    <script src="/pantong1993/assets/js/app.fd70b332.js" defer></script><script src="/pantong1993/assets/js/3.852716d1.js" defer></script><script src="/pantong1993/assets/js/1.922d510a.js" defer></script><script src="/pantong1993/assets/js/8.8b60ab3f.js" defer></script>
+  </body>
+</html>
