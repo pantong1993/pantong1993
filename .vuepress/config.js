@@ -2,6 +2,7 @@ module.exports = {
   "title": "个人博客",
   "description": "个人博客",
   "dest": "public",
+  "base": "/pantong1993/",
   "head": [
     [
       "link",
